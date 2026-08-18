@@ -1,0 +1,24 @@
+<div class="student-card" [class.passed]="isPassed" [class.failed]="!isPassed">
+  <div class="card-header">
+    <h3>{{ student.name }}</h3>
+    <span class="status-badge" [class.passed]="isPassed" [class.failed]="!isPassed">
+      {{ student.status }}
+    </span>
+  </div>
+
+  <p class="grade-line">Grade: {{ student.grade }} ({{ performanceLabel }})</p>
+
+  <div class="card-actions">
+    <button class="btn-toggle" (click)="toggleDetails()">
+      {{ showDetails ? 'Hide Details' : 'Show Details' }}
+    </button>
+    <button class="btn-delete" (click)="onDelete()">Delete</button>
+  </div>
+
+  <div class="details" *ngIf="showDetails">
+    <p><strong>Age:</strong> {{ student.age }}</p>
+    <p><strong>Grade:</strong> {{ student.grade }}</p>
+    <p><strong>Performance:</strong> {{ performanceLabel }}</p>
+    <p><strong>Status:</strong> {{ student.status }}</p>
+  </div>
+</div>

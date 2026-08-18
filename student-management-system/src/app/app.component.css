@@ -1,0 +1,21 @@
+.app-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+header h1 {
+  color: #2b3a55;
+  font-size: 1.8rem;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}

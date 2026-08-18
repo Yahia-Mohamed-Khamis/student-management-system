@@ -1,0 +1,38 @@
+<div class="list-wrapper">
+  <div class="list-toolbar">
+    <h2>Student List</h2>
+
+    <div class="stats">
+      <span class="stat passed">Passed: {{ passedCount }}</span>
+      <span class="stat failed">Failed: {{ failedCount }}</span>
+    </div>
+  </div>
+
+  <div class="controls">
+    <input
+      type="text"
+      placeholder="Search by name..."
+      [value]="searchTerm"
+      (input)="onSearchChange($any($event.target).value)">
+
+    <button class="btn-sort" (click)="toggleSort()">
+      Sort by Grade: {{ sortAscending ? 'Ascending' : 'Descending' }}
+    </button>
+
+    <button class="btn-visibility" (click)="toggleListVisibility()">
+      {{ listVisible ? 'Hide List' : 'Show List' }}
+    </button>
+  </div>
+
+  <div *ngIf="listVisible">
+    <div *ngIf="filteredStudents.length === 0" class="empty-state">
+      No Students Found
+    </div>
+
+    <app-student-card
+      *ngFor="let student of filteredStudents"
+      [student]="student"
+      (delete)="deleteStudent($event)">
+    </app-student-card>
+  </div>
+</div>

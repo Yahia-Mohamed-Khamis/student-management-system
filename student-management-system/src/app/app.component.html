@@ -1,0 +1,10 @@
+<div class="app-container">
+  <header>
+    <h1>🎓 Student Management System</h1>
+  </header>
+
+  <main>
+    <app-student-form (studentAdded)="onStudentAdded($event)"></app-student-form>
+    <app-student-list [students]="students"></app-student-list>
+  </main>
+</div>

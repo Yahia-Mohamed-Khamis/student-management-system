@@ -1,0 +1,71 @@
+.list-wrapper {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  max-width: 560px;
+}
+
+.list-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.list-toolbar h2 {
+  color: #2b3a55;
+}
+
+.stats {
+  display: flex;
+  gap: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.stat.passed {
+  color: #38a169;
+}
+
+.stat.failed {
+  color: #e53e3e;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.controls input {
+  flex: 1;
+  min-width: 160px;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.btn-sort, .btn-visibility {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  background: #edf2f7;
+  color: #2d3748;
+  white-space: nowrap;
+}
+
+.btn-sort:hover, .btn-visibility:hover {
+  background: #e2e8f0;
+}
+
+.empty-state {
+  text-align: center;
+  color: #a0aec0;
+  padding: 24px 0;
+  font-style: italic;
+}
